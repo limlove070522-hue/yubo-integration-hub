@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>예비교사 유보통합 준비 허브</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--tx:#222;--mu:#777;--ln:#e5e0d6;--ac:#2f7d6b;--ac2:#e8f3ef;--wr:#e07a3f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1c1b;--card:#262826;--tx:#eee;--mu:#a0a39f;--ln:#3a3d3a;--ac:#5cc2a8;--ac2:#243a33;--wr:#f0a068}}
+:root[data-theme="dark"]{--bg:#1b1c1b;--card:#262826;--tx:#eee;--mu:#a0a39f;--ln:#3a3d3a;--ac:#5cc2a8;--ac2:#243a33;--wr:#f0a068}
+*{box-sizing:border-box}html{color-scheme:light dark;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+header{padding:20px 16px 8px;max-width:960px;margin:auto}
+h1{margin:0;font-size:22px}header p{margin:4px 0 0;color:var(--mu);font-size:13px}
+nav{display:flex;gap:6px;overflow-x:auto;max-width:960px;margin:8px auto;padding:0 16px}
+nav button{white-space:nowrap;border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:20px;font:inherit;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{max-width:960px;margin:auto;padding:8px 16px 40px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:10px 0}
+.card h3{margin:0 0 6px;font-size:16px}
+.bar{height:8px;background:var(--ln);border-radius:4px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--ac);transition:width .3s}
+label.it{display:flex;gap:8px;align-items:flex-start;padding:4px 0;cursor:pointer}
+input,select,textarea,button.b{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:8px 10px;max-width:100%}
+textarea{width:100%;min-height:70px}input[type=text],input:not([type]),input[type=date]{width:100%}
+button.b{background:var(--ac);color:#fff;border-color:var(--ac);cursor:pointer}button.b.g{background:var(--bg);color:var(--tx);border-color:var(--ln)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1 1 140px}
+.tag{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:10px;padding:1px 9px;font-size:12px;margin-right:6px}
+.mu{color:var(--mu);font-size:13px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.cal div{min-height:52px;border:1px solid var(--ln);border-radius:6px;padding:2px 4px;font-size:12px;background:var(--card);cursor:pointer;overflow:hidden}
+.cal .h{min-height:0;border:0;background:none;text-align:center;color:var(--mu);cursor:default}.cal .sel{outline:2px solid var(--ac)}.cal .ev{display:block;background:var(--ac2);color:var(--ac);border-radius:3px;margin-top:2px;padding:0 3px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cal .ms{background:var(--wr);color:#fff}
+.ans{white-space:pre-wrap}.del{float:right;cursor:pointer;color:var(--mu);border:0;background:none}
+</style>
+</head>
+<body>
+<header><h1>🌱 예비교사 유보통합 준비 허브</h1><p>아동학과·유아교육과 1학년을 위한 준비 체크리스트 · 포트폴리오 · 일정 · 정책 Q&amp;A · 커뮤니티</p></header>
+<nav id="nav"></nav>
+<main>
+
+<section id="policy">
+<div class="card"><h3>유보통합이란?</h3><div>유치원(교육부)과 어린이집(보건복지부)으로 나뉜 교육·보육 체계를 하나로 합쳐, 0~5세 모든 영유아가 어느 기관에 다니든 차별 없이 질 높은 교육·돌봄을 받도록 하는 정책이에요.</div><div class="mu" style="margin-top:6px">목적: 국가책임 강화 · 질 향상 · 서비스 격차 해소 · 학부모 부담 경감</div></div>
+<div class="card"><h3>어디까지 왔나? (2026.10 기준)</h3>
+<div>🟢 2023 1단계: 추진위원회·자문단 구성, 행·재정 통합 기반 마련</div>
+<div>🟢 2024.6 어린이집 업무 보건복지부 → 교육부 이관, 중앙 관리체계 일원화</div>
+<div>🟡 2024.9~ 영유아학교 시범사업 (17개 시도 150개 기관, 최대 3년)</div>
+<div>🔴 교사 자격·양성·처우 통합, 지방 재정 이관은 남은 과제 · 완성 목표는 2030년으로 조정</div></div>
+<div class="card"><h3>3대 분야 13개 실행과제</h3><div class="mu"><b>상향평준화(5)</b> 이용시간·일수 보장, 교사 대 영유아 비율 개선, 단계적 무상교육·보육, 통합연수체계, 수요맞춤 프로그램<br><b>유치원·어린이집 통합(5)</b> 입학방식, 영유아교육과정, 통합교원 자격·양성, 교사 처우 개선, 설립·운영 기준<br><b>관리체계 개선(3)</b> 관리체계 일원화, 효율적 지원기반, 통합정보시스템</div></div>
+<h3 style="margin:18px 0 0">달라지는 점 따라가기</h3><div class="mu">변화별 현재 상태와 예비교사의 준비를 연결했어요. 진도 막대는 준비 항목을 체크하면 올라가요.</div>
+<div id="chg"></div>
+<div class="card"><h3>🗣 팀 조사에서 나온 현장 목소리</h3><div class="mu">학부모 12명 중 8명은 유보통합을 잘 모르거나 처음 알았고, 어린이집 교사는 제도 변화가 아직 현장에서 크게 체감되지 않는다고 말했어요. 현장이 제시한 대안은 ① 연령별 구분 유지·분리 운영 ② 함께 일하며 보완 ③ 경력 인정 + 단계적 자격 이행 ④ 공통 기준 + 현장 목소리 반영이었고, 합의 조건은 인정·단계·소통이에요.</div><button class="b" id="toqa" style="margin-top:8px">궁금한 점 물어보기 →</button></div>
+</section>
+
+<section id="prep">
+<div class="card"><b>전체 준비 진도</b> <span id="tot" class="mu"></span><div class="bar"><i id="totb"></i></div><div class="mu">체크 상태는 이 브라우저에 저장됩니다.</div></div>
+<div id="areas"></div>
+</section>
+
+<section id="port">
+<div class="card"><h3>포트폴리오 기록 추가</h3>
+<div class="row"><select id="pa"></select><input type="date" id="pd"></div>
+<input id="pt" placeholder="제목 (예: 어린이집 관찰실습 1주차)" style="margin-top:8px">
+<textarea id="pc" placeholder="무엇을 했고, 무엇을 배웠고, 앞으로 어떻게 이어갈까요?" style="margin-top:8px"></textarea>
+<div class="row" style="margin-top:8px"><button class="b" id="padd">기록 저장</button><button class="b g" id="pexp">전체 복사하기</button></div></div>
+<div id="plist"></div>
+</section>
+
+<section id="cal">
+<div class="card"><div class="row" style="flex-wrap:nowrap"><button class="b g" id="pm" style="flex:0">◀</button><b id="cm" style="text-align:center"></b><button class="b g" id="nm" style="flex:0">▶</button></div>
+<div class="cal" id="cg" style="margin-top:8px"></div></div>
+<div class="card"><h3 id="sd">날짜를 선택하세요</h3><div id="se"></div>
+<div class="row" style="margin-top:8px"><input id="ei" placeholder="일정 입력 (실습, 시험, 자격 신청 등)"><button class="b" id="ea" style="flex:0 0 auto">추가</button></div></div>
+<div class="card"><h3>유보통합 주요 일정</h3><div class="mu">2024.6 어린이집 업무 교육부 이관 · 2026.10 국회예산정책처, 완성 목표 2030년으로 조정 · 2030 완성 목표 시점. 달력에 주황색으로 표시됩니다.</div></div>
+</section>
+
+<section id="qa">
+<div class="card"><h3>유보통합 궁금증 물어보기</h3>
+<div class="mu">Claude가 답변합니다. 정책은 계속 바뀌므로 중요한 내용은 교육부·보건복지부 공식 자료로 꼭 확인하세요.</div>
+<div class="row" style="margin-top:8px" id="faq"></div>
+<textarea id="qi" placeholder="예: 통합교원 자격은 언제부터 적용되나요?" style="margin-top:8px"></textarea>
+<button class="b" id="qb" style="margin-top:8px">질문하기</button></div>
+<div id="qo"></div>
+</section>
+
+<section id="com">
+<div class="card" id="cbox"><h3>커뮤니티 글쓰기</h3>
+<div class="row"><input id="nn" placeholder="닉네임"><select id="cc"><option>정보 공유</option><option>질문</option><option>스터디 모집</option><option>실습 후기</option><option>자유</option></select></div>
+<textarea id="cb" placeholder="예비교사 친구들과 나누고 싶은 이야기를 적어 보세요" style="margin-top:8px"></textarea>
+<button class="b" id="cs" style="margin-top:8px">올리기</button></div>
+<div id="cl"><div class="mu">불러오는 중…</div></div>
+</section>
+</main>
+
+<script>
+(function(){
+var TABS=[["policy","📖 유보통합 이해"],["prep","✅ 준비 항목"],["port","📒 포트폴리오"],["cal","📅 달력"],["qa","💬 자유 질문"],["com","👥 커뮤니티"]];
+var AREAS=[
+["통합적 전문성","영아(0~2세)와 유아(3~5세) 발달 이해",["영아 발달 이론 정리하기","유아 발달 이론 정리하기","표준보육과정·누리과정 비교하기","영유아 안전·건강 관리 학습","놀이 활동 계획안 3개 작성"]],
+["현장 경험","어린이집·유치원 등 2~3곳 이상 경험",["어린이집 관찰·봉사 경험","유치원 관찰·봉사 경험","기관별 운영 방식 차이 기록","현직 교사 인터뷰 1회","실습 일지 꾸준히 쓰기"]],
+["상담·협력","학부모·동료 교사와의 소통",["학부모 상담 사례 읽기·역할극","보육교사·유치원 교사 협업 사례 조사","갈등 상황 대화법 익히기","팀 프로젝트에서 협력 경험 쌓기"]],
+["다양성 이해","장애·다문화 영유아 개별 지원",["통합교육·특수교육 기초 학습","다문화 가정 영유아 이해","개별 맞춤 지원 사례 정리"]],
+["제도 변화 적응","법·자격·처우 변화 꾸준히 확인",["유보통합 정책 소식 월 1회 확인","통합교원 자격 개편 동향 정리","보육교사·정교사 자격 경로 비교","전공 외 자격 취득 계획 세우기","교직 관련 법령 기초 학습","근로자 vs 교원 지위·처우 차이 정리","영유아학교 시범사업 사례 찾아 읽기"]],
+["교사 태도","영유아 중심의 교사관",["나의 교사관 한 문단 쓰기","영유아 권리·아동학대 예방 학습","교사 소진 관리법 알아보기"]],
+["질 관리 이해","통합 평가체계 5개 영역에 맞춘 교사 역량",["건강·안전: 안전한 생활환경 점검 방법 학습","상호작용·놀이: 교사-영유아 상호작용 관찰 기록","리더십·조직학습: 동료와 함께 배우는 연수 참여","가족·지역사회: 보호자·지역 연계 사례 조사","형평성·포용성: 개별 특성 맞춤 지원 사례 정리"]]
+];
+var $=function(i){return document.getElementById(i)};
+function ld(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+
+/* tabs */
+var nav=$("nav");
+TABS.forEach(function(t,i){var b=el("button",i?"":"on",t[1]);b.onclick=function(){go(t[0])};b.dataset.t=t[0];nav.appendChild(b)});
+function go(id){document.querySelectorAll("section").forEach(function(s){s.classList.toggle("on",s.id===id)});nav.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.dataset.t===id)});try{history.replaceState(null,"","#"+id)}catch(e){}}
+go(TABS.some(function(t){return t[0]===location.hash.slice(1)})?location.hash.slice(1):"policy");
+
+/* prep */
+var done=ld("prep",{});var CH,CHG;
+function drawPrep(){
+ var A=$("areas");A.textContent="";var all=0,ok=0;
+ AREAS.forEach(function(a,ai){
+  var c=el("div","card"),n=0;c.appendChild(el("h3","",a[0]));c.appendChild(el("div","mu",a[1]));if(CH&&CH[ai])c.appendChild(el("div","mu","🔗 관련 변화: "+CH[ai]));
+  var bar=el("div","bar"),fill=el("i");bar.appendChild(fill);c.appendChild(bar);
+  a[2].forEach(function(t,ti){var k=ai+"-"+ti;var l=el("label","it"),cb=document.createElement("input");cb.type="checkbox";cb.checked=!!done[k];
+   cb.onchange=function(){done[k]=cb.checked;sv("prep",done);drawPrep()};l.appendChild(cb);l.appendChild(el("span","",t));c.appendChild(l);all++;if(done[k]){ok++;n++}});
+  fill.style.width=Math.round(n/a[2].length*100)+"%";A.appendChild(c)});
+ $("tot").textContent=ok+" / "+all+" ("+Math.round(ok/all*100)+"%)";$("totb").style.width=Math.round(ok/all*100)+"%";drawPol();
+}
+drawPrep();
+
+/* portfolio */
+var CH=["0~2세 표준보육과정 개정, 교사 대 영유아 비율 개선, 영유아학교 시범사업","기관 간 격차 완화, 공통 기준 + 기관별 맞춤 지원","학부모·동료 교사 소통, 통합연수체계","장애·다문화 영유아 지원 확대","통합교원 자격·양성, 교사 처우·법적 지위, 법·재정 정비","영유아 중심 질 관리, 교사 처우 개선","통합 평가체계 5개 영역"];
+var CHG=[
+{t:"교원 통합: 자격·양성·처우",s:"🟡",now:"신규 교사는 학사학위 과정 중심, 현직은 특별교원양성과정으로 통합 자격을 취득하는 방안이 제시됐지만 사회적 합의는 아직이에요. 보육교사를 근로자에서 교원으로 바꾸는 법 개정은 추진되지 않았어요.",you:"두 자격 경로 비교, 복수 자격 계획 세우기, 처우·지위 차이 이해",a:4,q:"통합교원 자격은 어떻게 바뀔 예정인가요?"},
+{t:"법·재정 통합",s:"🔴",now:"지방교육재정교부금법 개정이 계류 중이고 지방 재정 이관은 미이행(2025.7 기준)이에요. 재원 분담 기준은 2030년 이후 확보가 목표예요.",you:"법령·정책 소식을 달마다 확인하는 습관",a:4,q:"유보통합 재정 통합은 왜 늦어지나요?"},
+{t:"교육과정·상향평준화",s:"🟡",now:"0~2세 표준보육과정 개정은 완료됐고, 교사 대 영유아 비율 개선과 영유아학교 시범사업이 진행 중이에요.",you:"영아·유아 발달과 표준보육과정·누리과정 비교 학습",a:0,q:"0~2세 표준보육과정은 무엇이 바뀌었나요?"},
+{t:"기관 간 격차 완화",s:"🟡",now:"공립·사립·민간·가정 기관의 시설·재정 지원 차이를 줄이고, 장애·다문화 영유아 지원을 늘리는 방향이에요.",you:"여러 기관 실습, 다양성 이해 학습",a:1,q:"기관 간 격차는 어떻게 줄이나요?"},
+{t:"저출생·지역 변화",s:"🟡",now:"영유아 감소로 정원 미달·폐원이 늘고, 농어촌은 통폐합 시 이용이 어려워져 기관 배치와 교원 수급 조정이 필요해요.",you:"지역별 기관 현황 조사, 진로 선택지 넓히기",a:1,q:"저출생이 유보통합과 교사 취업에 어떤 영향을 주나요?"},
+{t:"질 관리·평가체계",s:"🟡",now:"건강·안전, 상호작용·놀이, 리더십·조직학습, 가족·지역사회, 형평성·포용성 5개 영역으로 통합 평가체계를 마련하고 있어요.",you:"5개 영역별 교사 역할 이해와 사례 기록",a:6,q:"통합 평가체계 5개 영역은 교사에게 무엇을 요구하나요?"}
+];
+function prog(ai){var n=AREAS[ai][2].length,k=0;for(var i=0;i<n;i++)if(done[ai+"-"+i])k++;return Math.round(k/n*100)}
+function drawPol(){var L=$("chg");if(!L||!CHG)return;L.textContent="";CHG.forEach(function(c){var d=el("div","card");d.appendChild(el("h3","",c.s+" "+c.t));d.appendChild(el("div","","📍 현황: "+c.now));d.appendChild(el("div","","🎯 내 준비: "+c.you));
+ var p=prog(c.a);d.appendChild(el("div","mu","준비도 "+p+"% ("+AREAS[c.a][0]+")"));var b=el("div","bar"),f=el("i");f.style.width=p+"%";b.appendChild(f);d.appendChild(b);
+ var r=el("div","row"),b1=el("button","b","준비 항목 보기"),b2=el("button","b g","물어보기");b1.onclick=function(){go("prep")};b2.onclick=function(){$("qi").value=c.q;go("qa");ask()};r.appendChild(b1);r.appendChild(b2);d.appendChild(r);L.appendChild(d)})}
+$("toqa").onclick=function(){go("qa")};drawPrep();
+var P=ld("port",[]);var pa=$("pa");AREAS.forEach(function(a){var o=el("option","",a[0]);pa.appendChild(o)});
+$("pd").value=new Date().toISOString().slice(0,10);
+function drawPort(){var L=$("plist");L.textContent="";
+ if(!P.length){L.appendChild(el("div","mu","아직 기록이 없어요. 첫 기록을 남겨 보세요!"));return}
+ P.slice().sort(function(a,b){return b.d.localeCompare(a.d)}).forEach(function(e){
+  var c=el("div","card"),x=el("button","del","삭제");x.onclick=function(){P=P.filter(function(p){return p.id!==e.id});sv("port",P);drawPort()};
+  c.appendChild(x);c.appendChild(el("span","tag",e.a));c.appendChild(el("span","mu",e.d));c.appendChild(el("h3","",e.t));
+  var p=el("div","ans",e.c);c.appendChild(p);L.appendChild(c)})}
+$("padd").onclick=function(){var t=$("pt").value.trim();if(!t)return;P.push({id:Date.now(),a:pa.value,d:$("pd").value,t:t,c:$("pc").value.trim()});sv("port",P);$("pt").value="";$("pc").value="";drawPort()};
+$("pexp").onclick=function(){var s=P.slice().sort(function(a,b){return a.d.localeCompare(b.d)}).map(function(e){return "["+e.d+"] "+e.a+" - "+e.t+"\n"+e.c}).join("\n\n");
+ try{navigator.clipboard.writeText(s||"기록 없음");$("pexp").textContent="복사됨!";setTimeout(function(){$("pexp").textContent="전체 복사하기"},1500)}catch(e){}};
+drawPort();
+
+/* calendar */
+var MS={"2024-06-01":"어린이집 업무 교육부 이관","2026-10-27":"국회예산정책처 진단 발표","2030-01-01":"유보통합 완성 목표(2030)"};
+var EV=ld("ev",{});var cur=new Date();cur=new Date(cur.getFullYear(),cur.getMonth(),1);var sel=null;
+function ds(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function drawCal(){var g=$("cg");g.textContent="";$("cm").textContent=cur.getFullYear()+"년 "+(cur.getMonth()+1)+"월";
+ ["일","월","화","수","목","금","토"].forEach(function(d){g.appendChild(el("div","h",d))});
+ var first=cur.getDay(),days=new Date(cur.getFullYear(),cur.getMonth()+1,0).getDate();
+ for(var i=0;i<first;i++){var e=el("div");e.style.visibility="hidden";g.appendChild(e)}
+ for(var d=1;d<=days;d++){(function(d){var k=ds(new Date(cur.getFullYear(),cur.getMonth(),d));var c=el("div",k===sel?"sel":"",d);
+  if(MS[k])c.appendChild(el("span","ev ms",MS[k]));(EV[k]||[]).forEach(function(t){c.appendChild(el("span","ev",t))});
+  c.onclick=function(){sel=k;drawCal();drawSel()};g.appendChild(c)})(d)}}
+function drawSel(){var s=$("se");s.textContent="";$("sd").textContent=sel?sel+" 일정":"날짜를 선택하세요";if(!sel)return;
+ var l=(EV[sel]||[]);if(MS[sel])s.appendChild(el("div","mu","📌 "+MS[sel]));if(!l.length&&!MS[sel])s.appendChild(el("div","mu","등록된 일정이 없습니다."));
+ l.forEach(function(t,i){var r=el("div","",t),x=el("button","del","삭제");x.onclick=function(){EV[sel].splice(i,1);sv("ev",EV);drawCal();drawSel()};r.appendChild(x);s.appendChild(r)})}
+$("pm").onclick=function(){cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);drawCal()};
+$("nm").onclick=function(){cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);drawCal()};
+$("ea").onclick=function(){var t=$("ei").value.trim();if(!t||!sel)return;(EV[sel]=EV[sel]||[]).push(t);sv("ev",EV);$("ei").value="";drawCal();drawSel()};
+drawCal();
+
+/* Q&A */
+var CTX="너는 보육교사·유아교육 전공 1학년 예비교사를 돕는 유보통합 정책 안내자다. 아는 범위에서 쉽고 간결하게(10줄 이내) 답하고, 불확실하거나 바뀔 수 있는 정책은 그렇다고 밝히며 교육부·보건복지부 공식 자료 확인을 권해라. 배경: 유보통합은 유치원(교육부)과 어린이집(보건복지부)의 교육·돌봄 체계를 통합해 0~5세 영유아에게 격차 없는 서비스를 제공하려는 정책. 2024년 6월 어린이집 업무가 교육부로 이관됨. 교사 자격·양성·처우 통합과 재정 통합은 남은 과제이며 완성 목표는 2030년으로 조정됨(2026.10 국회예산정책처). 어린이집 보육교사는 영유아보육법상 근로자 지위(전문대 중심 양성), 유치원 교사는 유아교육법상 교원(4년제 중심)이라는 차이가 있음. 영유아학교 시범사업이 2024.9 시작됨.\n\n추가 배경: 유보통합 실행계획은 3대 분야 13개 과제(상향평준화 5, 유치원·어린이집 통합 5, 관리체계 개선 3). 2023.1 추진방안 발표, 2023.3 선도교육청 사업, 2023.12 정부조직법 의결·2024.6 시행, 2024.9 영유아학교 시범사업(17개 시도 150개 기관, 최대 3년). 지방은 지방교육자치법·지방교육재정교부금법 개정이 계류되어 재정 이관이 미이행(2025.7 기준). 교육부는 기본 운영시간 8시간+추가돌봄 4시간, 교사 대 아동 비율 개선, 무상교육·보육 확대, 대체교사 지원을 추진. 통합교원 자격 방안: 신규는 학사학위 대면 학과·전공, 현직은 특별교원양성과정. 보육교사의 법적 지위를 교원으로 바꾸는 법 개정은 2026년 기준 추진 전. 통합 평가체계 5개 영역: 건강·안전, 상호작용·놀이, 리더십·조직학습, 가족·지역사회, 형평성·포용성. 두 자격을 겸보유한 영유아교사가 약 11만 명(보육교사의 27.3%)이라는 자료가 있음. 팀 조사 결과: 설문 48명 중 41.7%가 유보통합을 잘 모르거나 처음 알았고, 갈등 원인 1위는 자격·양성 체계 차이(58.3%), 예비교사 준비 1위는 전문 지식·전공 역량(54.2%)과 현장 경험·소통(52.1%). 인터뷰 현장 교사들은 연령별 분리 유지, 함께 일하며 보완, 경력 인정과 단계적 자격 이행, 공통 기준을 대안으로 제시. 규칙: 위 내용에 없거나 2026.10 이후에 바뀌었을 수 있는 사항은 단정하지 말고 확인이 필요하다고 말할 것. 예비교사에게 구체적인 다음 행동 1~2개를 제안할 것.\n\n";
+["유보통합이 뭔가요?","보육교사와 유치원 교사는 뭐가 달라요?","1학년인 나는 지금 뭘 준비해야 하나요?","통합교원 자격은 어떻게 바뀔 예정인가요?"].forEach(function(q){var b=el("button","b g",q);b.onclick=function(){$("qi").value=q;ask()};$("faq").appendChild(b)});
+var busy=false;
+async function ask(){var q=$("qi").value.trim();if(!q||busy)return;var o=$("qo");o.style.display="block";o.textContent="답변을 준비하고 있어요…";busy=true;
+ try{var s=await claude.use("sample");if(!s){o.textContent="이 화면에서는 Q&A를 사용할 수 없어요.";busy=false;return}
+  var r=await s(CTX+q,{cache:false,onText:function(x){o.textContent=x.text}});o.textContent=r.text}
+ catch(e){o.textContent=(e&&e.code==="not_granted")?"Q&A 사용 권한이 허용되지 않았어요.":"답변을 가져오지 못했어요. 잠시 후 다시 시도해 주세요."}
+ busy=false}
+var H=[];
+function bub(role,txt){var d=el("div","card ans",txt);if(role==="u")d.style.background="var(--ac2)";$("qo").appendChild(d);return d}
+ask=async function(){var q=$("qi").value.trim();if(!q||busy)return;$("qi").value="";bub("u","🙋 "+q);var o=bub("a","답변을 준비하고 있어요…");busy=true;
+ try{var s=await claude.use("sample");if(!s){o.textContent="이 화면에서는 질문 기능을 사용할 수 없어요.";busy=false;return}
+  var hist=H.slice(-6).map(function(m){return (m.r==="u"?"학생: ":"안내자: ")+m.x}).join("\n");
+  var pr=AREAS.map(function(a,i){return a[0]+" "+prog(i)+"%"}).join(", ");
+  var r=await s(CTX+"학생의 현재 준비도: "+pr+"\n\n지금까지 대화:\n"+(hist||"(없음)")+"\n\n학생의 새 질문: "+q,{cache:false,onText:function(x){o.textContent=x.text}});
+  o.textContent=r.text;H.push({r:"u",x:q},{r:"a",x:r.text})}
+ catch(e){o.textContent=(e&&e.code==="not_granted")?"질문 기능 사용 권한이 허용되지 않았어요.":"답변을 가져오지 못했어요. 잠시 후 다시 시도해 주세요."}
+ busy=false;o.scrollIntoView({block:"nearest"})};
+$("qb").onclick=ask;drawPol();
+
+/* community */
+$("nn").value=ld("nick","");
+var cl=$("cl");
+function render(docs){cl.textContent="";if(!docs.length){cl.appendChild(el("div","mu","첫 글을 남겨 보세요!"));return}
+ docs.forEach(function(d){var p=d.data();var c=el("div","card");c.appendChild(el("span","tag",p.cat||"자유"));c.appendChild(el("b","",p.nick||"익명"));
+  c.appendChild(el("span","mu"," · "+new Date(p.t||0).toLocaleString("ko-KR")));c.appendChild(el("div","ans",p.body||""));cl.appendChild(c)})}
+(async function(){
+ var db=null;try{db=await claude.use("db")}catch(e){}
+ if(!db){$("cbox").style.display="none";cl.textContent="";cl.appendChild(el("div","card mu","커뮤니티는 로그인한 상태에서 공유 링크로 열면 사용할 수 있어요."));return}
+ var tm=setTimeout(function(){cl.textContent="불러오지 못했어요."},10000);
+ try{db.collection("posts").orderBy("t","desc").limit(50).onSnapshot(function(s){clearTimeout(tm);render(s.docs)},function(){clearTimeout(tm);cl.textContent="불러오지 못했어요."})}catch(e){clearTimeout(tm)}
+ $("cs").onclick=async function(){var b=$("cb").value.trim(),n=$("nn").value.trim()||"익명";if(!b)return;sv("nick",n);
+  try{await db.collection("posts").add({nick:n,cat:$("cc").value,body:b.slice(0,1000),t:Date.now()});$("cb").value=""}catch(e){alert("글을 올리지 못했어요.")}}
+})();
+})();
+</script>
+</body>
+</html>
